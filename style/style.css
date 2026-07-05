@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    background-color: #0E8784;
+    
+}
+div button{
+    animation-name: animation-button;
+    animation-duration: 2s;
+    
+}
+div button:nth-child(1) {
+    background-color: darkred;
+    color: #fff;
+    width: 100px;
+    height: 50px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    
+}
+div button:nth-child(1):hover {
+    background-color: #fff;
+    color: darkred;
+    width: 100px;
+    border: 2px solid darkred;
+}
+@keyframes animation-button{
+    from{
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+div button:nth-child(2) {
+    background-color: saddlebrown;
+    color: #fff;
+    width: 100px;
+    height: 50px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+div button:nth-child(2):hover {
+    background-color: #fff;
+    color: saddlebrown;
+    width: 100px;
+    border: 2px solid saddlebrown;
+}
+div button:nth-child(3) {
+    background-color: darkslategray;
+    color: #fff;
+    width: 100px;
+    height: 50px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+div button:nth-child(3):hover {
+    background-color: #fff;
+    color: darkslategray;
+    width: 100px;
+    border: 2px solid darkslategray;
+}
+div button:nth-child(4) {
+    background-color: cornflowerblue;
+    color: #fff;
+    width: 100px;
+    height: 50px;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+div button:nth-child(4):hover {
+    background-color: #fff;
+    color: cornflowerblue;
+    width: 100px;
+    border: 2px solid cornflowerblue;
+}
